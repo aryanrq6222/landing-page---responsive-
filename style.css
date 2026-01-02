@@ -1,0 +1,100 @@
+body{
+    padding: 25px;
+}
+
+.parent{
+    display: flex;
+    flex-direction: column;
+}
+
+.content{
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+}
+
+.sample{
+    height: 50px;
+    width: 100px;
+    padding: 10px;
+    padding-left: 200px;
+}
+
+.logo{
+    border-bottom: 1px solid grey;
+}
+
+.heading{
+    padding: 25px;
+    padding-left: 200px;
+    border-bottom: 1px solid grey;
+}
+
+.main{
+    padding-left: 200px;
+    padding-right: 200px;
+    display: grid;
+    grid-template-columns: 600px 400px;
+    gap: 25px;
+}
+
+.thumb{
+    height: 200px;
+    width: 375px;
+}
+
+.main2{
+    display: flex;
+    flex-direction: column;
+}
+
+.main2-2{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    height: 20px;
+    background-color: lightblue;
+}
+
+button{
+    width: 70px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+.footer{
+    display: flex;
+    background-color: black;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+    padding-bottom: 25px;
+}
+
+.footer-main{
+    display: flex;
+    border-bottom: 1px solid white;
+    gap: 50px;
+}
+
+@media(max-width: 500px)
+{
+    .main{
+        grid-template-columns: repeat(auto-fit, 400px);
+        padding-left: 10px;
+    }
+
+    .heading{
+        padding-left: 10px;
+    }
+
+    .logo{
+        padding-left: 10px;
+    }
+}
